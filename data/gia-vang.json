@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "kiem_luc": "2026-12-05T08:50:03+07:00",
+ "kiem_luc": "2026-12-05T09:00:04+07:00",
  "don_vi": "triệu đồng/lượng",
  "ghi_chu": [
   "Lưu ý: giá vàng miếng SJC tại DOJI và tại Bảo Tín Mạnh Hải đang lệch nhau 2,5 triệu đồng/lượng. Trang ghi đúng số của từng hãng, không tự chọn số nào."
@@ -11,9 +11,9 @@
    "loai": "vang_mieng",
    "mua": 134.0,
    "ban": 138.0,
-   "gio_nguon": "2026-12-05T08:50:00+07:00",
+   "gio_nguon": "2026-12-05T09:00:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-05T08:50:03+07:00"
+   "gio_ok_cuoi": "2026-12-05T09:00:05+07:00"
   },
   {
    "hang": "SJCN",
@@ -80,7 +80,7 @@
  "gio_khoi": [
   {
    "ma": "sjc",
-   "chu": "Cập nhật lúc: 08:50 05/12/2026",
+   "chu": "Cập nhật lúc: 09:00 05/12/2026",
    "tt": "ok"
   },
   {
