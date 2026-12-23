@@ -1,16 +1,18 @@
 {
  "phien_ban": 1,
- "kiem_luc": "2026-12-23T15:50:01+07:00",
+ "kiem_luc": "2026-12-23T16:00:03+07:00",
  "don_vi": "triệu đồng/lượng",
  "ghi_chu": [],
  "dong": [
   {
    "hang": "SJC",
    "loai": "vang_mieng",
-   "mua": 130.5,
-   "ban": 134.5,
+   "mua": null,
+   "ban": null,
    "gio_nguon": "2026-12-23T15:25:00+07:00",
-   "trang_thai": "ok",
+   "trang_thai": "loi",
+   "mua_cuoi": 130.5,
+   "ban_cuoi": 134.5,
    "gio_ok_cuoi": "2026-12-23T15:30:02+07:00"
   },
   {
@@ -18,36 +20,36 @@
    "loai": "nhan_9999",
    "mua": 130.3,
    "ban": 134.3,
-   "gio_nguon": "2026-12-23T15:44:00+07:00",
+   "gio_nguon": "2026-12-23T15:58:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:07+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:33+07:00"
   },
   {
    "hang": "DOJI",
    "loai": "vang_mieng",
    "mua": 130.5,
    "ban": 134.5,
-   "gio_nguon": "2026-12-23T15:51:00+07:00",
+   "gio_nguon": "2026-12-23T16:01:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:07+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:33+07:00"
   },
   {
    "hang": "DOJI",
    "loai": "kim_tt",
    "mua": 129.8,
    "ban": 133.8,
-   "gio_nguon": "2026-12-23T15:51:00+07:00",
+   "gio_nguon": "2026-12-23T16:01:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:07+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:33+07:00"
   },
   {
    "hang": "DOJI",
    "loai": "nhan_9999",
    "mua": 129.8,
    "ban": 133.8,
-   "gio_nguon": "2026-12-23T15:51:00+07:00",
+   "gio_nguon": "2026-12-23T16:01:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:07+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:33+07:00"
   },
   {
    "hang": "BTMH",
@@ -56,7 +58,7 @@
    "ban": 134.5,
    "gio_nguon": "2026-12-23T12:41:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:13+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:39+07:00"
   },
   {
    "hang": "BTMH",
@@ -65,35 +67,35 @@
    "ban": 134.0,
    "gio_nguon": "2026-12-23T12:41:00+07:00",
    "trang_thai": "ok",
-   "gio_ok_cuoi": "2026-12-23T15:51:13+07:00"
+   "gio_ok_cuoi": "2026-12-23T16:01:39+07:00"
   }
  ],
  "the_gioi": {
   "trang_thai": "ok",
-  "usd_oz": 3607.55,
-  "ty_gia": 26230.0,
-  "quy_doi": 114.09,
-  "gio": "2026-12-23T15:51:06+07:00"
+  "usd_oz": 3611.55,
+  "ty_gia": 26250.0,
+  "quy_doi": 114.3,
+  "gio": "2026-12-23T16:01:16+07:00"
  },
  "gio_khoi": [
   {
    "ma": "sjc",
-   "chu": "Cập nhật lúc: 15:51 23/12/2026",
+   "chu": "Cập nhật lúc: 16:01 23/12/2026",
    "tt": "ok"
   },
   {
    "ma": "doji",
-   "chu": "Cập nhật lúc: 15:51 23/12/2026",
+   "chu": "Cập nhật lúc: 16:01 23/12/2026",
    "tt": "ok"
   },
   {
    "ma": "htv",
-   "chu": "Cập nhật lúc: 15:51 23/12/2026",
+   "chu": "Cập nhật lúc: 16:01 23/12/2026",
    "tt": "ok"
   },
   {
    "ma": "btmh",
-   "chu": "Cập nhật lúc: 15:51 23/12/2026",
+   "chu": "Cập nhật lúc: 16:01 23/12/2026",
    "tt": "ok"
   }
  ]
